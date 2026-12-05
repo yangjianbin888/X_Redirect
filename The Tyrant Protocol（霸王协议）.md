@@ -39,22 +39,22 @@ After clarifying the proposition rating, Party A must choose one of two options:
 *   **Applicable Entities**: Party A with sufficient budget who simply wants to buy answers, or those raising Level C questions.
 *   **Cost**: Starting at **$2,000,000 USD** per subject.
 *   **Physical Price Increase Declaration**: It used to be 1 million USD. However, the 4D Smooth Poincaré Conjecture we proved in March was verified by OpenAI today; my proof path and conclusion are correct. The shortest path is closed-loop, and the universal axiom has been empirically verified. The premium is your payment for the years of trial-and-error saved and the certainty provided.
-    > **Appendix: Minimalist Proof Path of the 4D Smooth Poincaré Conjecture (Original lock in March 2026, verified by top-tier compute in December)**
-    > `[Origin] Tangent bundle splicing of the 4D manifold (M4)`
-    > `  │`
-    > `  ├─> [Conventional Deadlock] Homotopy group (Connectivity) ──(Attempting to force)──> Differential structure (Smoothness) ──> Logical Collapse`
-    > `  │`
-    > `  ├─> [G4 Topological Basis]`
-    > `  │      ├─> Local: Tangent space is flattenable (Trivialization)`
-    > `  │      └─> Global: Existence of topological knotting`
-    > `  │`
-    > `  ├─> [Extreme Value Phase Transition]`
-    > `  │      ├─> Mapping fracture: S4(G) to D4(G) is non-surjective`
-    > `  │      └─> Result: Local smoothness cannot cover global connectivity`
-    > `  │`
-    > `  └─> [Reverse Judgment]`
-    > `         ├─> Generation of infinitely many "Exotic Spheres"`
-    > `         └─> Physical Deadlock: Topological homeomorphism ≠ Diffeomorphism`
+
+
+> **Appendix: Minimalist Proof Path of the 4D Smooth Poincaré Conjecture (Original lock in March 2026, verified by top-tier compute in December)**
+> 
+> [Origin] Tangent bundle splicing ──>
+> 
+> [Deadlock] Homotopy forcing smoothness leads to collapse ──>
+> 
+> [G4 Basis] Local flattening but global knotting ──>
+> 
+> [Phase Transition] Mapping is non-surjective ──>
+> 
+> [Judgment] Topological homeomorphism ≠ Diffeomorphism
+
+***
+    
 *   **Anti-Monopoly Multiplicative Progression**: Conventional questions from the same entity are counted cumulatively based on history. The price for the N-th conventional subject question is calculated directly at **2 to the power of N times (multiplicative progression)** (capped at $100,000,000 USD). This mechanism is used to physically block a single capital entity from monopolizing the underlying topology.
 *   **Mechanism**: Party A pays in full after Party B submits the topology diagram. The transaction is finalized; Party A bears the physical risk of verification and execution, and Party B does not participate in subsequent profit sharing.
 
