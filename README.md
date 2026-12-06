@@ -37,7 +37,7 @@
 
 ### ⚖️ The Final Choice
 If the math computes and you are convinced, see:
-👉 **[ Review the Tyrant Protocol (Read at your own risk) ](https://github.com/yangjianbin888/X_Redirect/blob/main/The%20Tyrant%20Protocol.md)**
+👉 **[ Review the Tyrant Protocol (Read at your own risk) ](https://github.com/yangjianbin888/X_Redirect/blob/main/The%20Tyrant%20Protocol%EF%BC%88%E9%9C%B8%E7%8E%8B%E5%8D%8F%E8%AE%AE%EF%BC%89.md)**
 
 *"Physics has only choices, no compromises."*
 
@@ -82,6 +82,6 @@ If the math computes and you are convinced, see:
 
 ### ⚖️ 最终抉择
 如果你算通了，认可了，请看：
-👉 **[ 点击查阅《霸王协议（自愿观看）》 ](https://github.com/yangjianbin888/X_Redirect/blob/main/The%20Tyrant%20Protocol.md)**
+👉 **[ 点击查阅《霸王协议（自愿观看）》 ](https://github.com/yangjianbin888/X_Redirect/blob/main/The%20Tyrant%20Protocol%EF%BC%88%E9%9C%B8%E7%8E%8B%E5%8D%8F%E8%AE%AE%EF%BC%89.md)**
 
 *“物理只有抉择，没有两全。”*
